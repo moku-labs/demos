@@ -10,7 +10,7 @@ import { GAME_NAME, shutdown, startStack } from "./helpers/stack";
 /** Three cores and a real game start for each test. */
 const TIMEOUT_MS = 30_000;
 
-/** The 21 sources of the engine's read door, sorted. */
+/** The 22 sources of the engine's read door, sorted. */
 const GAME_SOURCES = [
   "game.assets",
   "game.at",
@@ -32,14 +32,16 @@ const GAME_SOURCES = [
   "game.schema",
   "game.sounds",
   "game.tainted",
+  "game.timelines",
   "game.ui"
 ];
 
-/** The 21 commands of the engine's write door, sorted. */
+/** The 23 commands of the engine's write door, sorted. */
 const GAME_COMMANDS = [
   "game.answer",
   "game.bookmark",
   "game.capture",
+  "game.clock",
   "game.debug",
   "game.drag",
   "game.fill",
