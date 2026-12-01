@@ -39,7 +39,7 @@ import {
 /** Every journey gets 30 s: three cores and a real game start for each one. */
 const TIMEOUT_MS = 30_000;
 
-/** The 22 game sources of the merge game's manifest (engine of moku-labs/game#65), sorted. */
+/** The 23 game sources of the merge game's manifest (engine of moku-labs/game#65), sorted. */
 const GAME_SOURCES = [
   "game.assets",
   "game.at",
@@ -62,7 +62,8 @@ const GAME_SOURCES = [
   "game.sounds",
   "game.tainted",
   "game.timelines",
-  "game.ui"
+  "game.ui",
+  "game.warming"
 ];
 
 /** The 23 game commands of the merge game's manifest (engine of moku-labs/game#65), sorted. */
