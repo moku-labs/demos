@@ -7,7 +7,7 @@
       "dependencies": {
         "@moku-labs/common": "0.3.12",
         "@moku-labs/core": "1.7.6",
-        "@moku-labs/game": "0.15.214",
+        "@moku-labs/game": "0.15.215",
         "@moku-labs/native": "0.3.19",
         "@moku-labs/system": "0.3.8",
         "@tauri-apps/api": "2.12.1",
@@ -141,7 +141,7 @@
 
     "@moku-labs/editor": ["@moku-labs/editor@0.10.25", "", { "dependencies": { "elkjs": "0.12.0", "preact": "10.29.8" }, "peerDependencies": { "@moku-labs/common": "^0.3.4", "@moku-labs/core": "^1.7.1", "@moku-labs/game": ">=0.15.0", "typescript": ">=5.5" }, "bin": { "moku-editor": "dist/bin.mjs" } }, "sha512-hyLTWDJIUrOpk4/HIAOAPjcfotfKL8DTiSDj2wnXhfxhp1B1mHfNMI63/syQJbT435/TuS4kTgtst8RPZ4SQPw=="],
 
-    "@moku-labs/game": ["@moku-labs/game@0.15.214", "", { "dependencies": { "immer": "11.1.18", "maxrects-packer": "2.7.3", "yoga-layout": "3.2.1" }, "peerDependencies": { "@moku-labs/common": "^0.3.12", "@moku-labs/core": "^1.7.1", "@moku-labs/native": "^0.3.18", "@moku-labs/system": "^0.3.1", "pixi.js": "^8.22.0", "playwright-core": ">=1.50.0", "sharp": "^0.34.0", "typescript": ">=5.5" }, "optionalPeers": ["@moku-labs/native", "@moku-labs/system", "playwright-core", "sharp", "typescript"], "bin": { "moku-game": "bin/moku-game.mjs", "moku-game-index": "bin/moku-game-index.mjs", "moku-game-assets": "bin/moku-game-assets.mjs" } }, "sha512-WkOKfYpHIOTYii3IhREOOZ816Z+iTto0EqSjGZGvWRKN7TNqNnLeUNnnVELUVv5PKd7YKnGkyLKztTd7TJUwsA=="],
+    "@moku-labs/game": ["@moku-labs/game@0.15.215", "", { "dependencies": { "immer": "11.1.18", "maxrects-packer": "2.7.3", "yoga-layout": "3.2.1" }, "peerDependencies": { "@moku-labs/common": "^0.3.12", "@moku-labs/core": "^1.7.1", "@moku-labs/native": "^0.3.18", "@moku-labs/system": "^0.3.1", "pixi.js": "^8.22.0", "playwright-core": ">=1.50.0", "sharp": "^0.34.0", "typescript": ">=5.5" }, "optionalPeers": ["@moku-labs/native", "@moku-labs/system", "playwright-core", "sharp", "typescript"], "bin": { "moku-game": "bin/moku-game.mjs", "moku-game-index": "bin/moku-game-index.mjs", "moku-game-assets": "bin/moku-game-assets.mjs" } }, "sha512-XlGp3eZbQO9DPAgnJh2vTcLKCS+00tonf4pTCn+pcnDcobanWFQZG/t/NfwegWDwdiSsMxgFW/iDNm54kgpeWQ=="],
 
     "@moku-labs/native": ["@moku-labs/native@0.3.19", "", { "dependencies": { "@tauri-apps/cli": "~2.12" }, "peerDependencies": { "@moku-labs/common": "^0.3.4", "@moku-labs/core": "^1.7.1" } }, "sha512-Z4QRKz/fkmjjfnKNOqsw5ePqiUEp8YlC0jtM81fTd8Ya+LDATBvbroSI159JdWzsnRvxLr0QDgjK7tEsRF5Ttg=="],
 
