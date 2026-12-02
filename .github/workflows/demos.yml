@@ -43,9 +43,12 @@ jobs:
   demos:
     needs: changed
     if: needs.changed.outputs.demos != '[]'
-    uses: moku-labs/ci/.github/workflows/demos.yml@v1
+    uses: moku-labs/ci/.github/workflows/demos.yml@fix/demos-visual-hang
     with:
       tier: full
+      # THROWAWAY: reproduce the visual (ticktoe) hang on moku-labs/game#288's engine. Do not merge.
+      game: https://pkg.pr.new/@moku-labs/game@c9483b8a674e644ceeb3d0092f89c9914493dc2a
+      bun_version: "1.4.3"
       only: ${{ needs.changed.outputs.demos }}
       # The demos of this pull request, not main: demos.yml checks out moku-labs/demos at this ref.
       demos_ref: ${{ github.event.pull_request.head.sha }}
