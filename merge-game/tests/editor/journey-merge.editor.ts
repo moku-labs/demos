@@ -66,7 +66,7 @@ const GAME_SOURCES = [
   "game.warming"
 ];
 
-/** The 23 game commands of the merge game's manifest (engine of moku-labs/game#65), sorted. */
+/** The 24 game commands of the merge game's manifest (engine of moku-labs/game#65), sorted. */
 const GAME_COMMANDS = [
   "game.answer",
   "game.bookmark",
@@ -80,6 +80,7 @@ const GAME_COMMANDS = [
   "game.key",
   "game.mute",
   "game.pause",
+  "game.pipelinesTake",
   "game.reducedMotion",
   "game.restore",
   "game.resume",

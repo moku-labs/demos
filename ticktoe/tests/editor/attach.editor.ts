@@ -37,7 +37,7 @@ const GAME_SOURCES = [
   "game.warming"
 ];
 
-/** The 23 commands of the engine's write door, sorted. */
+/** The 24 commands of the engine's write door, sorted. */
 const GAME_COMMANDS = [
   "game.answer",
   "game.bookmark",
@@ -51,6 +51,7 @@ const GAME_COMMANDS = [
   "game.key",
   "game.mute",
   "game.pause",
+  "game.pipelinesTake",
   "game.reducedMotion",
   "game.restore",
   "game.resume",
