@@ -7,15 +7,15 @@
       "dependencies": {
         "@moku-labs/common": "0.3.12",
         "@moku-labs/core": "1.7.6",
-        "@moku-labs/game": "0.15.240",
-        "@moku-labs/native": "0.3.19",
-        "@moku-labs/system": "0.3.8",
+        "@moku-labs/game": "0.15.247",
+        "@moku-labs/native": "0.3.24",
+        "@moku-labs/system": "0.3.9",
         "@tauri-apps/api": "2.12.1",
         "@tauri-apps/plugin-haptics": "2.4.1",
         "pixi.js": "8.22.0",
       },
       "devDependencies": {
-        "@moku-labs/editor": "0.10.25",
+        "@moku-labs/editor": "0.10.32",
         "@playwright/test": "1.63.0",
         "@types/bun": "1.4.2",
         "happy-dom": "20.14.5",
@@ -139,13 +139,13 @@
 
     "@moku-labs/core": ["@moku-labs/core@1.7.6", "", {}, "sha512-CdCxX/9zwJ9Czv45I/CmDuV8sV1r9uiOSfUzckD3MZC8eumO1QcT4PY4yiSXd0zspsTgdsntFxfDHkUUYVp5Iw=="],
 
-    "@moku-labs/editor": ["@moku-labs/editor@0.10.25", "", { "dependencies": { "elkjs": "0.12.0", "preact": "10.29.8" }, "peerDependencies": { "@moku-labs/common": "^0.3.4", "@moku-labs/core": "^1.7.1", "@moku-labs/game": ">=0.15.0", "typescript": ">=5.5" }, "bin": { "moku-editor": "dist/bin.mjs" } }, "sha512-hyLTWDJIUrOpk4/HIAOAPjcfotfKL8DTiSDj2wnXhfxhp1B1mHfNMI63/syQJbT435/TuS4kTgtst8RPZ4SQPw=="],
+    "@moku-labs/editor": ["@moku-labs/editor@0.10.32", "", { "dependencies": { "elkjs": "0.12.0", "preact": "10.29.8" }, "peerDependencies": { "@moku-labs/common": "^0.3.4", "@moku-labs/core": "^1.7.1", "@moku-labs/game": ">=0.15.0", "typescript": ">=5.5" }, "bin": { "moku-editor": "dist/bin.mjs" } }, "sha512-dlPj6WUo9XqpEiM7yPGrXWyLfyu0jzCND5RvjPeTG18dMYTKROPdK7Rum29FHUUV8Hvya6McX3OJO4/IpFa6kg=="],
 
-    "@moku-labs/game": ["@moku-labs/game@0.15.240", "", { "dependencies": { "immer": "11.1.18", "maxrects-packer": "2.7.3", "yoga-layout": "3.2.1" }, "peerDependencies": { "@moku-labs/common": "^0.3.12", "@moku-labs/core": "^1.7.1", "@moku-labs/native": "^0.3.20", "@moku-labs/system": "^0.3.1", "pixi.js": "^8.22.0", "playwright-core": ">=1.50.0", "sharp": "^0.34.0", "typescript": ">=5.5" }, "optionalPeers": ["@moku-labs/native", "@moku-labs/system", "playwright-core", "sharp", "typescript"], "bin": { "moku-game": "bin/moku-game.mjs", "moku-game-index": "bin/moku-game-index.mjs", "moku-game-assets": "bin/moku-game-assets.mjs" } }, "sha512-Kn7GyfbVrRGyFR1Hb35AStJBnkrGFUGHOOScn0NXvOYgXEZmdXzvCo0Ho6p7g88caJxIPiHRlQEHJTlwM6Wqyw=="],
+    "@moku-labs/game": ["@moku-labs/game@0.15.247", "", { "dependencies": { "immer": "11.1.18", "maxrects-packer": "2.7.3", "yoga-layout": "3.2.1" }, "peerDependencies": { "@moku-labs/common": "^0.3.12", "@moku-labs/core": "^1.7.1", "@moku-labs/native": "^0.3.23", "@moku-labs/system": "^0.3.9", "pixi.js": "^8.22.0", "playwright-core": ">=1.50.0", "sharp": "^0.34.0", "typescript": ">=5.5" }, "optionalPeers": ["@moku-labs/native", "@moku-labs/system", "playwright-core", "sharp", "typescript"], "bin": { "moku-game": "bin/moku-game.mjs", "moku-game-index": "bin/moku-game-index.mjs", "moku-game-assets": "bin/moku-game-assets.mjs" } }, "sha512-+BzbsrQPM4nc1IWKrbUWXsXy4axu18rvCd0VXYnmUVxjXoPaUg5l1xoz50rAhgMF4hLC493v2EvP9+zM6aTFNA=="],
 
-    "@moku-labs/native": ["@moku-labs/native@0.3.19", "", { "dependencies": { "@tauri-apps/cli": "~2.12" }, "peerDependencies": { "@moku-labs/common": "^0.3.4", "@moku-labs/core": "^1.7.1" } }, "sha512-Z4QRKz/fkmjjfnKNOqsw5ePqiUEp8YlC0jtM81fTd8Ya+LDATBvbroSI159JdWzsnRvxLr0QDgjK7tEsRF5Ttg=="],
+    "@moku-labs/native": ["@moku-labs/native@0.3.24", "", { "dependencies": { "@tauri-apps/cli": "~2.12" }, "peerDependencies": { "@moku-labs/common": "^0.3.4", "@moku-labs/core": "^1.7.1" } }, "sha512-OarUY7LK3GjzWpkl/R1OKfCfdnZQj0pE39jEGipSdbxYf32/Lkk1jh2zuMSjW+L9B/hrDwAgO+i8EO1LdpAP8Q=="],
 
-    "@moku-labs/system": ["@moku-labs/system@0.3.8", "", { "dependencies": { "idb-keyval": "6.3.0" }, "peerDependencies": { "@moku-labs/common": "^0.3.4", "@moku-labs/core": "^1.7.1", "@tauri-apps/api": "^2.12.0", "@tauri-apps/plugin-clipboard-manager": "^2.3.0", "@tauri-apps/plugin-deep-link": "^2.4.0", "@tauri-apps/plugin-haptics": "^2.4.0", "@tauri-apps/plugin-notification": "^2.3.0", "@tauri-apps/plugin-store": "^2.4.0" }, "optionalPeers": ["@tauri-apps/api", "@tauri-apps/plugin-clipboard-manager", "@tauri-apps/plugin-deep-link", "@tauri-apps/plugin-haptics", "@tauri-apps/plugin-notification", "@tauri-apps/plugin-store"] }, "sha512-G1fhV0iyf3qXM59zg6aNEGr0GXLOUeatKnX87DmoYuo83ClCnnJsKqZ9WmM0YWQy0eoIfQcd1B5fwquB3wYEHA=="],
+    "@moku-labs/system": ["@moku-labs/system@0.3.9", "", { "dependencies": { "idb-keyval": "6.3.0" }, "peerDependencies": { "@moku-labs/common": "^0.3.4", "@moku-labs/core": "^1.7.1", "@tauri-apps/api": "^2.12.0", "@tauri-apps/plugin-clipboard-manager": "^2.3.0", "@tauri-apps/plugin-deep-link": "^2.4.0", "@tauri-apps/plugin-haptics": "^2.4.0", "@tauri-apps/plugin-notification": "^2.3.0", "@tauri-apps/plugin-opener": "^2.0.0", "@tauri-apps/plugin-store": "^2.4.0" }, "optionalPeers": ["@tauri-apps/api", "@tauri-apps/plugin-clipboard-manager", "@tauri-apps/plugin-deep-link", "@tauri-apps/plugin-haptics", "@tauri-apps/plugin-notification", "@tauri-apps/plugin-opener", "@tauri-apps/plugin-store"] }, "sha512-wkYyCiMo5+OiFqbKTrGlRmHGjrKTu/Qc97MbO1ObOxp6z+ox3cTgdhk2H7YtB095H+uXIQ4ABYHyiCZTx8ZChw=="],
 
     "@napi-rs/lzma-linux-x64-gnu": ["@napi-rs/lzma-linux-x64-gnu@1.5.1", "", { "os": "linux", "cpu": "x64" }, "sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ=="],
 
