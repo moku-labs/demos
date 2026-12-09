@@ -29,15 +29,15 @@
   "dependencies": {
     "@moku-labs/common": "0.3.12",
     "@moku-labs/core": "1.7.6",
-    "@moku-labs/game": "0.15.240",
-    "@moku-labs/native": "0.3.19",
-    "@moku-labs/system": "0.3.8",
+    "@moku-labs/game": "0.15.247",
+    "@moku-labs/native": "0.3.24",
+    "@moku-labs/system": "0.3.9",
     "@tauri-apps/api": "2.12.1",
     "@tauri-apps/plugin-haptics": "2.4.1",
     "pixi.js": "8.22.0"
   },
   "devDependencies": {
-    "@moku-labs/editor": "0.10.25",
+    "@moku-labs/editor": "0.10.32",
     "@playwright/test": "1.63.0",
     "@types/bun": "1.4.2",
     "happy-dom": "20.14.5",
