@@ -453,6 +453,11 @@ Subject: A speaker with exactly two sound waves, drawn as two clear curved arcs 
 - Built on 2026-09-23 with `msdf-bmfont-xml`: MSDF, distance range 6, export size 48
   (display) and 44 (body), one 512 × 512 page each, 174 glyphs (Latin, Cyrillic, digits and
   punctuation), BMFont XML.
+- The display font was rebuilt on 2026-12-11 at distance range 14, so the engine draws the
+  outlines of the cream styles from the distance field: `msdf-bmfont-xml` 2.8.0,
+  `-t msdf -s 48 -r 14 -p 2 -b 2 -m 1024,1024`, the same 174 glyphs, one 625 × 619 page. Source:
+  the Google Fonts static instance of Rubik at weight 800 (`Rubik-ExtraBold.ttf`); the advances
+  and kerning equal those of the range 6 build.
 
 ## Sounds
 
