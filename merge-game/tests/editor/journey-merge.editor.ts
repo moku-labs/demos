@@ -627,7 +627,8 @@ describe("journey-merge: Game and Render", () => {
         scene = await gameView.scene();
         return scene.calibrated;
       }, "a calibrated scene");
-      expect(scene.nodes.get(BOARD_SLOT)?.rect).toEqual({ x: 55, y: 801, w: 970, h: 970 });
+      // The tray in the middle of the headless frame, 1575 units wide.
+      expect(scene.nodes.get(BOARD_SLOT)?.rect).toEqual({ x: 303, y: 801, w: 970, h: 970 });
       const sawmill = [...scene.nodes.values()].find(
         node => node.entity?.owner === "board.generators"
       );
