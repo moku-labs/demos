@@ -499,7 +499,7 @@ describe("timber-screens — Home", () => {
     await game.app.stop();
   });
 
-  it("scales the centre group down as one when the room under the bar is short", async () => {
+  it("stands the centre group at its full size on the shortest shape of a page", async () => {
     const game = await startBooted();
 
     await frames(game);
@@ -507,9 +507,11 @@ describe("timber-screens — Home", () => {
     const middle = rectOf(game, "homeMiddle");
     const centre = nodeOf(game.app.ui.tree(), "homeCentre");
 
-    // Headless the screen is 1080 × 1440, the shortest shape: the group of 1644 units shrinks.
-    expect(centre?.fitScale).toBeCloseTo(middle.h / (centre?.rect.h ?? 1), 5);
-    expect(centre?.fitScale).toBeLessThan(1);
+    // Headless the screen is 1575 × 2100, the shortest shape a page gives at `referenceLong` 2100:
+    // the room under the bar is 1862 units, and the group of 1644 fits it without shrinking.
+    expect(middle.h).toBe(1862);
+    expect(centre?.rect.h).toBe(1644);
+    expect(centre?.fitScale).toBe(1);
 
     await game.app.stop();
   });

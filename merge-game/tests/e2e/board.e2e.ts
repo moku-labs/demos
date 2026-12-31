@@ -68,7 +68,8 @@ describe("timber-board — the column (p2)", () => {
     expect(strip.y).toBe(hud.y + hud.h + 11);
     // The strip gives the tray's 24 units back and 18 more: its cards hang over the tray (p2).
     expect(tray).toMatchObject({ y: strip.y + strip.h - 18, w: 970, h: 970 });
-    expect(tray.x + tray.w / 2).toBe(strip.x + strip.w / 2);
+    // The headless frame is 1575 units wide, an odd number: the tray lands on a whole unit, half off.
+    expect(Math.abs(tray.x + tray.w / 2 - (strip.x + strip.w / 2))).toBeLessThanOrEqual(0.5);
     // The bar keeps its place in p2: the 42 units the tray rose under the strip are its gap.
     expect(bar).toMatchObject({ y: tray.y + tray.h + 66, w: 830, h: 160 });
     // The tray is never fitted on its own: the viewport fits the whole column.

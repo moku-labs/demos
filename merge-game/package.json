@@ -27,11 +27,11 @@
     "lint": "oxlint"
   },
   "dependencies": {
-    "@moku-labs/common": "0.3.12",
+    "@moku-labs/common": "0.3.13",
     "@moku-labs/core": "1.7.6",
-    "@moku-labs/game": "0.15.240",
-    "@moku-labs/native": "0.3.19",
-    "@moku-labs/system": "0.3.8",
+    "@moku-labs/game": "0.15.282",
+    "@moku-labs/native": "0.3.32",
+    "@moku-labs/system": "0.3.11",
     "@tauri-apps/api": "2.12.1",
     "@tauri-apps/plugin-haptics": "2.4.1",
     "pixi.js": "8.22.0"

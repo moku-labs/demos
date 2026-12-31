@@ -155,7 +155,8 @@ describe("interface-merge — the HUD on the board", () => {
       "energyPill",
       "settings"
     ]);
-    expect(bar.rect.w).toBe(1080);
+    // The row spans the headless frame: 3:4 at the 2100 units of `referenceLong`.
+    expect(bar.rect.w).toBe(1575);
     expect(bar.children.every(child => child.rect.w > 0 && child.rect.h > 0)).toBe(true);
     expect(game.app.world.projection.entityOf("hud", "settings")).toBe(elementOf(game, "settings"));
 
